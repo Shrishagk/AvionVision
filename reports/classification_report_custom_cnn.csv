@@ -1,0 +1,24 @@
+,precision,recall,f1-score,support
+001.Black_footed_Albatross,0.0,0.0,0.0,30.0
+002.Laysan_Albatross,0.0,0.0,0.0,30.0
+004.Groove_billed_Ani,0.0,0.0,0.0,30.0
+010.Red_winged_Blackbird,0.5,0.03333333333333333,0.0625,30.0
+011.Rusty_Blackbird,0.0,0.0,0.0,30.0
+013.Bobolink,0.0,0.0,0.0,30.0
+014.Indigo_Bunting,0.0,0.0,0.0,30.0
+021.Eastern_Towhee,0.0,0.0,0.0,30.0
+027.Shiny_Cowbird,0.0,0.0,0.0,30.0
+030.Fish_Crow,0.0,0.0,0.0,30.0
+031.Black_billed_Cuckoo,0.0,0.0,0.0,30.0
+035.Purple_Finch,0.0,0.0,0.0,30.0
+036.Northern_Flicker,0.0,0.0,0.0,30.0
+038.Great_Crested_Flycatcher,0.0,0.0,0.0,30.0
+040.Olive_sided_Flycatcher,0.0,0.0,0.0,30.0
+059.California_Gull,0.0,0.0,0.0,30.0
+061.Heermann_Gull,0.0,0.0,0.0,30.0
+062.Herring_Gull,0.0,0.0,0.0,30.0
+063.Ivory_Gull,0.05578512396694215,0.9,0.10505836575875487,30.0
+072.Pomarine_Jaeger,0.05263157894736842,0.06666666666666667,0.058823529411764705,30.0
+accuracy,0.05,0.05,0.05,0.05
+macro avg,0.03042083514571553,0.05,0.01131909475852598,600.0
+weighted avg,0.030420835145715527,0.05,0.011319094758525978,600.0

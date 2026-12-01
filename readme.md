@@ -225,21 +225,30 @@ The validation loss decreased from 0.5439 in the first fine-tuning epoch to 0.45
 
 ### 5.2 MobileNetV2
 
-MobileNetV2 will be implemented as a lightweight alternative to EfficientNetB0.
+File: `src/train_mobilenetv2.py`
 
-The objective is to compare:
+MobileNetV2 is implemented using ImageNet transfer learning with in-model `[-1, 1]` rescaling (`Rescaling(1/127.5, offset=-1.0)`), followed by a two-stage training schedule:
 
-- Classification accuracy.
-- Precision, recall, and F1-score.
-- Model size.
-- Training time.
-- Inference performance.
+1. **Frozen Backbone Stage:** 20 epochs with Adam (`lr=1e-3`).
+2. **Fine-Tuning Stage:** Last 30 backbone layers unfrozen (with `BatchNormalization` kept frozen) for up to 15 epochs with Adam (`lr=1e-5`).
 
 ### 5.3 Custom CNN
 
-A custom Convolutional Neural Network will be developed as a baseline model.
+File: `src/train_custom_cnn.py`
 
-It will help evaluate how a CNN trained specifically on the selected dataset compares with pretrained transfer-learning architectures.
+A compact 3-block convolutional neural network (`32 → 64 → 128` filters) with Batch Normalization, ReLU, MaxPooling, progressive Dropout, Global Average Pooling, and `Dense(20, softmax)` is implemented as a from-scratch baseline trained for up to 30 epochs with early stopping.
+
+### 5.4 Comparative Analysis & Visualizations
+
+Files: `src/compare_models.py`, `src/visualize_comparison.py`, `reports/comparative_study.md`
+
+All three architectures are evaluated on the shared data contract (`src/data_pipeline.py`) across:
+
+- Accuracy, Macro & Weighted Precision, Recall, and F1-score.
+- Confusion matrices and per-class classification reports.
+- Saved model size (MB) and parameter counts.
+- Batch and single-image inference latency (ms/image) and throughput.
+- Comparative bar charts, accuracy-vs-latency trade-off plots, training curves, and normalized confusion matrix heatmaps.
 
 ## 🔍 6. Model Explainability — Grad-CAM
 
@@ -449,9 +458,9 @@ All team members are expected to:
 | Training and validation curves | Completed |
 | EfficientNetB0 fine-tuning | Completed |
 | Final test-set evaluation | Pending |
-| MobileNetV2 implementation | Pending |
-| Custom CNN implementation | Pending |
-| Model comparison | Pending |
+| MobileNetV2 implementation | Completed (`src/train_mobilenetv2.py`) |
+| Custom CNN implementation | Completed (`src/train_custom_cnn.py`) |
+| Model comparison | Completed (`src/compare_models.py`, `src/visualize_comparison.py`, `reports/comparative_study.md`) |
 | Grad-CAM implementation | Pending |
 | Unknown-species detection | Pending |
 | Streamlit dashboard | Pending |
