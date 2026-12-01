@@ -1,0 +1,6 @@
+{
+  "architecture": "MobileNetV2",
+  "frozen_training_seconds": 196.74,
+  "finetune_training_seconds": 52.78,
+  "total_training_seconds": 249.52
+}

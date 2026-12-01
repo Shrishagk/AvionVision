@@ -1,0 +1,4 @@
+model_key,architecture,checkpoint,num_samples,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,model_size_mb,total_params,trainable_params,training_seconds,total_batch_inference_seconds,batch_ms_per_image,throughput_images_per_sec,single_image_ms
+efficientnet,EfficientNetB0,models/efficientnet_finetuned_best.keras,600,0.8483,0.8551,0.8483,0.8494,0.8551,0.8483,0.8494,27.866,4075191,1508980,,16.5028,27.505,36.36,1722.187
+mobilenetv2,MobileNetV2,models/mobilenetv2_finetuned_best.keras,600,0.78,0.794,0.78,0.7818,0.794,0.78,0.7818,20.998,2283604,1536340,249.52,14.0951,23.492,42.57,1261.719
+custom_cnn,Custom CNN,models/custom_cnn_best.keras,600,0.05,0.0304,0.05,0.0113,0.0304,0.05,0.0113,1.176,96500,96052,174.26,8.2801,13.8,72.46,1929.797
