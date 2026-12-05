@@ -1,0 +1,287 @@
+/* ========================================================================
+   AvionVision - Professional Dark Theme Stylesheet
+   Color Palette:
+   - Primary Background: #101418 (Dark Charcoal)
+   - Secondary Panels:   #191F25 (Charcoal Surface)
+   - Accent / Green:     #35B779 (Forest Green)
+   - Accent Hover:       #2DA068
+   - Headings:           #FFFFFF (Pure White)
+   - Body Text:          #E1E7EC (Clean Off-White)
+   - Secondary / Muted:  #9EABB8 (Muted Slate Grey)
+   - Subtle Borders:     #26303A (Card Outline)
+   ======================================================================== */
+
+/* Root & Global Styling */
+html, body, [data-testid="stAppViewContainer"] {
+    background-color: #101418 !important;
+    color: #E1E7EC !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Sidebar Customization */
+[data-testid="stSidebar"] {
+    background-color: #141A20 !important;
+    border-right: 1px solid #222B34 !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #222B34 !important;
+}
+
+/* Main Content Container Padding */
+.main .block-container {
+    padding-top: 2rem !important;
+    padding-bottom: 3rem !important;
+    max-width: 1350px !important;
+}
+
+/* Header Banner */
+.avion-header {
+    background: linear-gradient(135deg, #191F25 0%, #161C22 100%);
+    border: 1px solid #26303A;
+    border-radius: 12px;
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 1.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.avion-title-area h1 {
+    color: #FFFFFF !important;
+    font-size: 1.95rem !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.avion-title-area p {
+    color: #9EABB8 !important;
+    font-size: 0.95rem !important;
+    margin: 0.35rem 0 0 0 !important;
+}
+
+.avion-status-badge {
+    background-color: rgba(53, 183, 121, 0.12);
+    border: 1px solid rgba(53, 183, 121, 0.35);
+    color: #35B779;
+    padding: 0.45rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.avion-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #35B779;
+    box-shadow: 0 0 8px rgba(53, 183, 121, 0.8);
+}
+
+/* KPI Metric Cards */
+.kpi-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.8rem;
+}
+
+@media (max-width: 900px) {
+    .kpi-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .kpi-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.kpi-card {
+    background-color: #191F25;
+    border: 1px solid #26303A;
+    border-radius: 12px;
+    padding: 1.25rem 1.4rem;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+    border-color: #35B779;
+    transform: translateY(-2px);
+}
+
+.kpi-label {
+    color: #9EABB8;
+    font-size: 0.82rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.kpi-value {
+    color: #FFFFFF;
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.kpi-subtext {
+    color: #9EABB8;
+    font-size: 0.8rem;
+    margin-top: 0.4rem;
+}
+
+.kpi-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 0.72rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #9EABB8;
+    border: 1px solid #2B3642;
+}
+
+/* General Panel Cards & Streamlit Bordered Containers */
+.avion-card,
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #191F25 !important;
+    border: 1px solid #26303A !important;
+    border-radius: 12px !important;
+    padding: 1.35rem 1.5rem !important;
+    margin-bottom: 1.25rem !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18) !important;
+}
+
+.avion-card-title {
+    color: #FFFFFF;
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Prediction Result Highlight Box */
+.prediction-box {
+    background: linear-gradient(135deg, rgba(53, 183, 121, 0.12) 0%, rgba(25, 31, 37, 0.8) 100%);
+    border: 1px solid rgba(53, 183, 121, 0.4);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.prediction-species-title {
+    color: #FFFFFF;
+    font-size: 1.45rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.prediction-confidence-pill {
+    background-color: #35B779;
+    color: #0B1116;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+/* Form Controls & Buttons */
+.stButton>button {
+    background-color: #35B779 !important;
+    color: #0B1116 !important;
+    border: none !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    padding: 0.55rem 1.4rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.stButton>button:hover {
+    background-color: #2DA068 !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 12px rgba(53, 183, 121, 0.3) !important;
+}
+
+.stButton>button:active {
+    transform: scale(0.98);
+}
+
+/* File Uploader Customization */
+[data-testid="stFileUploader"] {
+    background-color: #161C22;
+    border: 1px dashed #35B779;
+    border-radius: 10px;
+    padding: 0.8rem;
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: #4CD391;
+}
+
+/* Tables & DataFrames */
+[data-testid="stDataFrame"] {
+    border: 1px solid #26303A;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: transparent;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 42px;
+    white-space: pre-wrap;
+    background-color: #191F25;
+    border-radius: 8px;
+    color: #9EABB8;
+    border: 1px solid #26303A;
+    padding: 0 16px;
+    font-weight: 500;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: rgba(53, 183, 121, 0.15) !important;
+    border-color: #35B779 !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+}
+
+/* Demo Data Notice Banner */
+.demo-banner {
+    background-color: rgba(230, 162, 60, 0.1);
+    border: 1px solid rgba(230, 162, 60, 0.3);
+    color: #E6A23C;
+    padding: 0.75rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}

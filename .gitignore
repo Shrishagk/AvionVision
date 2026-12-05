@@ -26,3 +26,6 @@ Thumbs.db
 
 # TensorFlow logs
 logs/
+
+# Local SQLite observation database
+app/observations.db
