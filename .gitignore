@@ -31,3 +31,5 @@ logs/
 models/*.keras
 .keras_cache/
 
+# Local SQLite observation database
+app/observations.db
