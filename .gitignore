@@ -27,5 +27,9 @@ Thumbs.db
 # TensorFlow logs
 logs/
 
+# Generated model checkpoints are local training artifacts, not source files.
+models/*.keras
+.keras_cache/
+
 # Local SQLite observation database
 app/observations.db
